@@ -7,7 +7,9 @@ see a UAC prompt. Seriously. Never.
 
 ## ⚠ Use at your own risk
 This project is in the early stages. It may have bugs and security holes. That
-said, I am using this regularly and it works for me.
+said, I am using this regularly and it works for me. If you still want to try
+this out, you can get the binaries for x64 Windows
+[here](https://github.com/parkovski/wsudo/releases).
 
 ## How to build/run?
 This project relies on another of my projects,
