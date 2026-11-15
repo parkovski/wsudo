@@ -3,13 +3,17 @@
 ## Why another sudo for Windows?
 Every other sudo project I've seen requires at least one UAC prompt. This sudo
 runs a system service to assign new tokens to a process and therefore you never
-see a UAC prompt. Seriously. Never.
+see a UAC prompt.
 
 ## ⚠ Use at your own risk
-This project is in the early stages. It may have bugs and security holes. That
-said, I am using this regularly and it works for me. If you still want to try
-this out, you can get the binaries for x64 Windows
-[here](https://github.com/parkovski/wsudo/releases).
+By using this program, you are potentially exposing your password to anyone
+capable of reading from your lower-privileged terminal. While Unix sudo shares
+this risk, Windows has traditionally been much more targeted by malware and by
+disclosing your password in this way, you could be opening up your system to
+attacks that otherwise wouldn't have been capable of acquiring administrator
+privileges. If you want to use this program, that is up to you, but you should
+at least be aware that it does not share the same level of security that UAC
+authentication provides.
 
 ## How to build/run?
 This project relies on another of my projects,
